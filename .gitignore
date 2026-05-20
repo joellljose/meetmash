@@ -1,0 +1,16 @@
+# OS Files
+.DS_Store
+Thumbs.db
+*.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDEs
+.vscode/
+.idea/
+
+# Local configuration overrides
+.env
+.env.local
